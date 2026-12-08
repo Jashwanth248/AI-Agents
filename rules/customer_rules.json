@@ -1,0 +1,20 @@
+{
+  "version": "customer-demo-1.0",
+  "filename_pattern": "^CUSTOMERS_[0-9]{8}_[0-9]{3}\\.(csv|json|xml)$",
+  "max_file_bytes": 2000000,
+  "primary_key": "customer_id",
+  "fields": {
+    "customer_id": {"type": "str", "required": true},
+    "name": {"type": "str", "required": true},
+    "email": {"type": "email", "required": true},
+    "age": {"type": "int", "required": true},
+    "start_date": {"type": "date", "required": true},
+    "end_date": {"type": "date", "required": true},
+    "status": {"type": "str", "required": true}
+  },
+  "conditions": [
+    {"op": "date_gte", "field": "end_date", "other_field": "start_date", "code": "034", "message": "End date must be on or after start date"},
+    {"op": "int_gte", "field": "age", "value": 18, "code": "AGE_018", "message": "Customer age must be at least 18"},
+    {"op": "one_of", "field": "status", "values": ["ACTIVE", "INACTIVE"], "code": "STATUS_001", "message": "Status must be ACTIVE or INACTIVE"}
+  ]
+}

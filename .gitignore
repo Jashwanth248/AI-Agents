@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+.pytest_cache/
+data/
+output/
+inbox/
+archive/
+quarantine/
+*.db
+*.sqlite*
+*.log

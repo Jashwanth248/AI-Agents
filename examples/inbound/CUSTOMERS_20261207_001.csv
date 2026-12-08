@@ -1,0 +1,8 @@
+customer_id,name,email,age,start_date,end_date,status
+C100,Alice Johnson,alice@example.test,28,2026-01-01,2026-12-31,ACTIVE
+C200,Bob Smith,bob@example.test,35,2026-02-01,2026-12-31,ACTIVE
+C300,Charlie Brown,charlie@example.test,25,2026-03-01,2026-12-31,ACTIVE
+C301,Young Student,young@example.test,17,2026-03-01,2026-12-31,ACTIVE
+C302,Date Error,date@example.test,29,2026-12-31,2026-01-01,ACTIVE
+C303,,noname@example.test,22,2026-03-01,2026-12-31,ACTIVE
+C304,Diana Prince,diana@example.test,30,2026-04-01,2026-12-31,ACTIVE

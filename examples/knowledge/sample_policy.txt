@@ -1,0 +1,6 @@
+Sample Employee Policy (fictional)
+Employees receive 15 days of annual vacation leave after completing their probation period.
+All leave requests should be sent to the employee's manager at least seven days before the requested leave starts.
+Employees must complete security awareness training once a year.
+Visitors must sign in at the front desk and wear a visitor badge during their visit.
+This sample policy exists only to test the AI-Agents project. It is not a real company policy.
